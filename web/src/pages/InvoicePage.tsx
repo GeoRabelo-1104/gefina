@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import { InvoiceTable } from "./InvoiceTable.tsx";
-import { Invoice } from "./invoiceType.ts";
+import { InvoiceTable } from "../components/InvoiceTable.tsx";
+import { Invoice } from "../types/invoiceType.ts";
 
 export default function InvoicePage() {
     // tipagem do useState, definindo que pode receber apenas uma lista de invoice
