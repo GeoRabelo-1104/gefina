@@ -3,7 +3,7 @@ import { Router } from 'express'; // função responsável pelos roteamentos
 import {
     findAllInvoices,
     findInvoiceById
-} from './invoice.service.ts';
+} from '../services/invoice.service.ts';
 
 const router = Router();
 
